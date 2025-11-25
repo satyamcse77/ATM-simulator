@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1e1e2f, #3a3a5d);
+    font-family: Arial;
+    color: white;
+    text-align: center;
+}
+
+.screen {
+    display: none;
+    padding: 30px;
+    animation: fade 0.6s;
+}
+
+.visible {
+    display: block;
+}
+
+.main-btn, .bank-btn, .menu-btn {
+    padding: 12px 20px;
+    font-size: 18px;
+    margin: 10px;
+    background: #00d2ff;
+    border: none;
+    color: black;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+input {
+    padding: 12px;
+    width: 180px;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+}
+
+#bank-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 400px;
+    overflow-y: scroll;
+}
+
+.bank-btn {
+    background: white;
+    color: black;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+}

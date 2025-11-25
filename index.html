@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="index.css">
+<title>ATM Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="welcome-page" class="screen visible">
+    <h1 class="title">WELCOME TO ATM</h1>
+    <button onclick="goToBankSelect()" class="main-btn">Select Your Bank</button>
+</div>
+
+<div id="bank-page" class="screen">
+    <h2>Select Your Bank</h2>
+    <div id="bank-list"></div>
+</div>
+
+<div id="pin-page" class="screen">
+    <h2 id="bankName"></h2>
+    <p>Enter Your PIN</p>
+    <input id="pinInput" type="password" maxlength="4" placeholder="****">
+    <button onclick="goToMenu()" class="main-btn">Proceed</button>
+</div>
+
+<div id="menu-page" class="screen">
+    <h2>Main Menu</h2>
+    <button onclick="checkBalance()" class="menu-btn">Check Balance</button>
+    <button onclick="withdrawMoney()" class="menu-btn">Withdraw Money</button>
+    <button onclick="showMiniStatement()" class="menu-btn">Mini Statement</button>
+</div>
+
+<div id="output-page" class="screen">
+    <h2>Result</h2>
+    <p id="outputText"></p>
+    <button onclick="backToMenu()" class="main-btn">Back</button>
+</div>
+
+<audio id="beep" src="https://assets.mixkit.co/active_storage/sfx/2000/2000-preview.mp3"></audio>
+
+<script src="index.js"></script>
+</body>
+</html>
+
+
+
